@@ -1,5 +1,5 @@
 <!--
-  PON PERUMAL | GITHUB PROFILE README
+  PONPERUMAL M | GITHUB PROFILE README
   Create a PUBLIC repository named exactly: Ponperumal12
   Upload this file to the repository root as README.md.
 -->
@@ -39,7 +39,7 @@
 
 ## `01 / ABOUT ME`
 
-I'm **Pon Perumal**, a third-year **B.E. Computer Science and Engineering** student at **Rajalakshmi Institute of Technology, Chennai** (2024–2028), based in Tamil Nadu, India.
+I'm **Ponerumal M**, a third-year **B.E. Computer Science and Engineering** student at **Rajalakshmi Institute of Technology, Chennai** (2024–2028), based in Tamil Nadu, India.
 
 I'm working towards becoming an **AI Engineer**. I enjoy building practical applications that connect machine learning, backend APIs, data, and user-facing products.
 
