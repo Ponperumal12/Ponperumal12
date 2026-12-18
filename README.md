@@ -34,7 +34,7 @@
 
 </div>
 
-🌈 A Little About Me
+A Little About Me
 <img align="right" width="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ponperumal12&layout=donut&hide_border=true&bg_color=00000000&title_color=8B6B4A&text_color=8A8F98" alt="Top languages"/>
 
 Hey! I'm Ponperumal M — a third-year B.E. Computer Science and Engineering student at Rajalakshmi Institute of Technology, Chennai (2024–2028), from Tamil Nadu, India.
