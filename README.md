@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,55:C8102E,100:F5D547&height=210&section=header&text=Pon%20Perumal&fontSize=58&fontColor=F5F2EB&fontAlignY=38&desc=AI%20ENGINEERING%20%7C%20MACHINE%20LEARNING%20%7C%20BUILDING%20REAL%20SOLUTIONS&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Pon Perumal profile banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,55:C8102E,100:F5D547&height=210&section=header&text=Ponperumal M&fontSize=58&fontColor=F5F2EB&fontAlignY=38&desc=AI%20ENGINEERING%20%7C%20MACHINE%20LEARNING%20%7C%20BUILDING%20REAL%20SOLUTIONS&descAlignY=60&descSize=14&animation=fadeIn" width="100%" alt="Pon Perumal profile banner"/>
 
 <a href="https://github.com/Ponperumal12">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1200&color=F5D547&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Pon+Perumal+%F0%9F%91%8B;Aspiring+AI+Engineer;Computer+Science+Engineering+Student;Learning+%E2%80%A2+Building+%E2%80%A2+Improving" alt="Typing introduction"/>
