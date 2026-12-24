@@ -68,9 +68,9 @@ Intern · Present
 <img src="https://img.shields.io/badge/INTERNSHIP-8B6B4A?style=flat-square"/>
 <img src="https://img.shields.io/badge/APP%20DEVELOPMENT-A1887F?style=flat-square"/>
 
-Currently gaining hands-on industry experience at Ark Codux Digital, applying Python, AI/ML, and software development skills to practical projects while learning how real-world products are designed, built, and delivered.
+Currently gaining hands-on industry experience as an App Development Intern at Ark Codux Digital, working on real-world application development while improving skills in Flutter, backend integration, API development, and database connectivity. Exploring how applications are designed, developed, integrated, and delivered in practical environments.
 
-Focus areas: Python · AI/ML · Software Development · Problem Solving
+Focus areas: Flutter · Backend Development · REST APIs · Database Integration · Problem Solving
 
 </td>
 </tr>
